@@ -1,2 +1,2 @@
 # map
-Scrollable map pf my CV
+Scrollable map of my CV
